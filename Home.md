@@ -3,7 +3,7 @@
    * [로그인](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)      /login POST
    * [회원가입](https://github.com/kcartoonworld/kcartoonserver/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)      /signup POST
 ------
-* [메인페이지](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80)     /main GET
+* [메인페이지](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80)     /comic GET
     * [만화보기](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A7%8C%ED%99%94%EB%B3%B4%EA%B8%B0)     /comic/{comicIdx} GET
     * [만화투표리스트](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A7%8C%ED%99%94%ED%88%AC%ED%91%9C%EB%A6%AC%EC%8A%A4%ED%8A%B8)     /comic/{comicIdx}/vote GET
     * [만화투표하기](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A7%8C%ED%99%94%ED%88%AC%ED%91%9C%ED%95%98%EA%B8%B0)      /comic/{comicIdx}/vote POST
