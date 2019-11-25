@@ -15,5 +15,5 @@
 ------
 * 개인정보
     * [개인정보보기](https://github.com/kcartoonworld/kcartoonserver/wiki/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%EA%B8%B0) *
-    * [비밀번호수정](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%EC%88%98%EC%A0%95)
+    * [비밀번호수정](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%EC%88%98%EC%A0%95) *
     * [내작품보기](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%82%B4%EC%9E%91%ED%92%88%EB%B3%B4%EA%B8%B0)
