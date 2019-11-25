@@ -5,6 +5,7 @@
 ------
 * [메인페이지](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80)
     * [만화보기](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A7%8C%ED%99%94%EB%B3%B4%EA%B8%B0)
+    * [만화업로드] (https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A7%8C%ED%99%94-%EC%97%85%EB%A1%9C%EB%93%9C)
     * [만화투표리스트](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A7%8C%ED%99%94%ED%88%AC%ED%91%9C%EB%A6%AC%EC%8A%A4%ED%8A%B8)
     * [만화투표하기](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A7%8C%ED%99%94%ED%88%AC%ED%91%9C%ED%95%98%EA%B8%B0)
     * [만화 컷 업로드](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A7%8C%ED%99%94-%EC%BB%B7-%EC%97%85%EB%A1%9C%EB%93%9C) *
