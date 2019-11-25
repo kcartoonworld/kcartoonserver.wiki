@@ -10,7 +10,7 @@
     * [만화 업로드](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A7%8C%ED%99%94-%EC%97%85%EB%A1%9C%EB%93%9C) *
 ------
 * 랭킹
-    * [랭킹](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%9E%AD%ED%82%B9)
+    * [랭킹](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%9E%AD%ED%82%B9) *
 ------
 * 개인정보
     * [개인정보보기](https://github.com/kcartoonworld/kcartoonserver/wiki/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%EA%B8%B0)
